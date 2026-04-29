@@ -1,0 +1,514 @@
+User_Email,Timestamp,Query,Response,Destination
+daveom8955@gmail.com,2026-04-14 22:56:44,taj mahal,"The Taj Mahal, a stunning mausoleum in Uttar Pradesh, is a must-visit destination in India. As of now, the crowd level is 🔴 Extreme, with an estimated 421 visitors per day. The risk flag is normal, so it's a safe time to visit.
+
+For a comfortable trip, consider visiting between October to March, whe...",Taj Mahal
+daveom8955@gmail.com,2026-04-14 23:37:39,red fort,"The Red Fort in Delhi is a popular tourist destination. According to our ML model outputs, the crowd level at the Red Fort is currently 🔴 High, with an estimated 288 visitors per day. The risk flag is normal, indicating a safe environment for visitors.
+
+If you're planning to visit, the best time is ...",Red Fort
+omdave8955@gmail.com,2026-04-14 23:39:17,science city,"Science City in Gujarat is a great destination for those interested in science and technology. According to our data, the crowd level is currently 🟢 Low, with an estimated 233 visitors per day. The risk flag is normal, indicating a safe environment for visitors.
+
+The best time to visit Science City ...",Science City
+daveom8955@gmail.com,2026-04-15 13:19:30,taj mahal,"The Taj Mahal, a stunning mausoleum in Uttar Pradesh, is a must-visit destination in India. As of now, the crowd level is Extreme 🔴, with an estimated 421 visitors per day. The Risk Flag is Normal, so it's safe to visit.
+
+For a comfortable trip, consider visiting between October to March, which is t...",Taj Mahal
+daveom8955@gmail.com,2026-04-15 13:19:59,science city,"Science City in Gujarat is a great destination for those interested in science and technology. The crowd level is currently 🟢 Low, with an estimated 233 visitors per day. The risk flag is normal, indicating a safe environment for visitors.
+
+The best time to visit Science City is from October to Marc...",Science City
+daveom8955@gmail.com,2026-04-15 13:20:32,statue of liberty,"It seems you're interested in the Statue of Liberty. However, I'll provide information on a similar monument in India, the Statue of Unity, as my primary data is focused on Indian travel.
+
+The Statue of Unity, located in Gujarat, is a monument with a high crowd level 🟡. It's estimated to have around...",Statue of Unity
+daveom8955@gmail.com,2026-04-15 13:21:19,bali,"Bali, a beautiful island in Indonesia. For a general overview, Bali is a popular tourist destination known for its stunning beaches, temples, and vibrant culture. 
+
+The best time to visit Bali is during the dry season, from May to September. The island experiences a moderate climate, with temperatur...",Statue of Unity
+daveom8955@gmail.com,2026-04-15 13:22:26,engineering and tech,"If you're interested in engineering and tech, India has a plethora of destinations to explore. The Statue of Unity, located in Gujarat, is an exemplary feat of engineering, being the world's tallest statue at 182 meters. 
+
+The site attracts a crowd level of 🔴 High, with an estimated 367 visitors per...",Statue of Unity
+daveom8955@gmail.com,2026-04-15 18:33:12,bali,"Bali, the beautiful island in Indonesia. If you're planning a trip to Bali, you're in for a treat. The best time to visit is during the dry season, from May to September, when the weather is warm and sunny. According to Wikipedia, Bali is a popular tourist destination, known for its stunning beaches...",Bali
+daveom8955@gmail.com,2026-04-15 18:33:32,statue of unity,"The Statue of Unity, located in Gujarat, India, is a monumental tribute to Sardar Vallabhbhai Patel. With a high crowd level 🔴, it's essential to plan your visit accordingly. The estimated number of visitors per day is around 367. 
+
+The best time to visit is from October to March, with a moderate Ai...",Statue of Unity
+daveom8955@gmail.com,2026-04-15 18:33:48,statue of liberty,"The Statue of Liberty is an iconic monument, but I'll provide information on a similar statue, the Statue of Unity, as it's available in my dataset. 
+
+The Statue of Unity, located in Gujarat, India, has a **High** 🟡 crowd level, with an estimated 367 visitors per day. The risk flag is normal, indica...",Statue of Unity
+daveom8955@gmail.com,2026-04-15 18:34:18,efil tower,"The Eiffel Tower. One of the most iconic landmarks in the world, located in the heart of Paris, France. If you're planning to visit, the best time to go is from September to November or from March to May, when the weather is mild and pleasant. Summer can be quite crowded, while winters are chilly.
+
+...",Efil Tower
+daveom8955@gmail.com,2026-04-15 18:34:43,nayagra falls,"It seems you're referring to Niagara Falls. However, I have information on Abbey Falls, which might be what you're looking for, given the similarity in names. 
+
+Abbey Falls, located in Karnataka, India, is a beautiful waterfall in the Western Ghats. According to my analysis, the crowd level at Abbey...",Abbey Falls
+daveom8955@gmail.com,2026-04-15 18:35:04,ram mandir ayodhya,"Ayodhya, a city in Uttar Pradesh, India, is famous for the Ram Mandir, a temple dedicated to Lord Rama. According to Wikipedia, Ayodhya is a significant pilgrimage site and has been a major tourist destination, with over 110 million visitors in the first half of 2024.
+
+However, I'd like to provide i...",Ayodhya Hills
+daveom8955@gmail.com,2026-04-15 18:35:25,ram jaman bhumi,"You're looking for information on Ram Janmabhoomi. According to our data, the crowd level at Ram Janmabhoomi is currently 🟢 Low, with an estimated 239 visitors per day. The risk flag is normal, indicating a safe environment for visitors.
+
+Ram Janmabhoomi, which translates to 'Birthplace of Rama', is...",Ram Janmabhoomi
+daveom8955@gmail.com,2026-04-15 18:36:49,ladakh,"Ladakh, a breathtaking destination in the Indian Himalayas. Located in the state of Jammu and Kashmir, Ladakh is known for its stunning landscapes, rich culture, and adventure activities. The best time to visit Ladakh is from June to September, when the weather is mild and pleasant, with temperature...",Ladakh
+daveom8955@gmail.com,2026-04-15 18:40:51,paris,"The City of Light - Paris, the capital of France, is a must-visit destination for any traveler. As Wikipedia notes, Paris is known for its stunning architecture, art museums, and romantic atmosphere. The best time to visit Paris is from September to November or from March to May, when the weather is...",Paris
+daveom8955@gmail.com,2026-04-15 18:41:38,science city,"You're interested in Science City. According to my analysis, the crowd level at Science City is 🟢 Low, with an estimated 233 visitors per day. The Risk Flag is normal, so you can plan your visit without any concerns.
+
+Science City is located in Gujarat, India, and it's a great place to visit from Oc...",Science City
+daveom8955@gmail.com,2026-04-15 18:46:41,science city,"You're interested in Science City. 🌆 Located in Gujarat, India, it's a popular destination for science enthusiasts. 
+
+The crowd level at Science City is 🟢 Low, with an estimated 233 visitors per day. The risk flag is normal, so you can plan your visit without any concerns. 
+
+If you're planning to vi...",Science City
+daveom8955@gmail.com,2026-04-15 18:47:26,give list of hotels and resturants in ahmedabad,"Ahmedabad, a vibrant city in Gujarat, India. I'd be happy to provide you with some information on hotels and restaurants in the city. 
+
+For hotels, some popular options include:
+* The Leela Ahmedabad
+* Hyatt Ahmedabad
+* The Grand Bhagwati
+* Hotel Pride
+* ITC Grand Central
+
+As for restaurants, Ahmeda...",List Hotels
+daveom8955@gmail.com,2026-04-15 18:47:51,ITC Grand Central,"The ITC Grand Central. Located in the heart of Mumbai, India, this luxurious hotel is a great place to stay while exploring the city. As a travel expert, I can tell you that the best time to visit Mumbai is from October to February, when the weather is mild and pleasant. During this time, you can en...",Itc Grand Central
+daveom8955@gmail.com,2026-04-15 18:48:07,Ram Janmabhoomi,"Ram Janmabhoomi, the birthplace of Rama, is a significant religious site in Ayodhya, Uttar Pradesh. According to Wikipedia, it is believed to be the location where Rama, the seventh avatar of the Hindu deity Vishnu, was born. 
+
+The site is expected to have a 🟢 Low crowd level, with an estimated 239 ...",Ram Janmabhoomi
+daveom8955@gmail.com,2026-04-15 18:48:30,Shree Ramjanmbhumi Temple Ayodhya.,"The Shree Ramjanmbhumi Temple in Ayodhya is a significant Hindu temple and a major pilgrimage site. As a prominent destination, I can provide you with some insights about this location.
+
+The temple is expected to have a **🟡 Medium** crowd level, considering its importance and popularity among devote...",Akshardham Temple
+daveom8955@gmail.com,2026-04-15 18:49:08,Shree Ramjanmbhumi Temple Ayodhya also list of hotels to stay and resturant ,"**Shree Ramjanmbhumi Temple, Ayodhya**
+The Shree Ramjanmbhumi Temple is a significant pilgrimage site in Ayodhya, Uttar Pradesh. To plan your visit, here's some essential information:
+
+* **Crowd Level:** 🟡 Medium (expected 241 visitors/day)
+* **Best Time to Visit:** October to March
+
+For your stay, ...",Akshardham Temple
+daveom8955@gmail.com,2026-04-17 14:04:50,serenity space,"Serenity in space - what a fascinating concept. As a travel assistant, I'd like to introduce you to a unique destination that embodies the spirit of serenity in the vastness of space. While we can't physically visit the fictional spaceship Serenity from the 2005 film, we can explore the idea of find...",Serenity Space
+daveom8955@gmail.com,2026-04-17 14:05:32,serenity space gota ahmedabad,"Serenity Space in Gota, Ahmedabad, sounds like a tranquil oasis. As a travel assistant, I'd be happy to provide you with an overview of this location. 
+
+Gota is a suburb in Ahmedabad, Gujarat, known for its serene atmosphere and natural beauty. The best time to visit Gota is during the winter months...",Serenity Space Gota Ahmedabad
+daveom8955@gmail.com,2026-04-17 14:06:15,effil tower,"The Eiffel Tower. One of the most iconic landmarks in the world, located in the beautiful city of Paris, France. As Wikipedia notes, it was named after the engineer Gustave Eiffel, whose company designed and built the tower from 1887 to 1889. If you're planning to visit, the best time to go is from ...",Effil Tower
+omdave8955@gmail.com,2026-04-17 18:23:26,ahmedabas,"Ahmedabad, a vibrant city in the Indian state of Gujarat. As the most populous city in the state, Ahmedabad is a hub of economic, industrial, and cultural activity. Located near the banks of the Sabarmati River, the city is a treasure trove of history, architecture, and delicious food.
+
+The best tim...",Ahmedabas
+omdave8955@gmail.com,2026-04-17 18:23:45,ahmedabad,"Ahmedabad, a vibrant city in the state of Gujarat, India. Known for its rich history, cultural heritage, and modern infrastructure, Ahmedabad is a must-visit destination for travelers. The best time to visit Ahmedabad is from October to March, when the weather is pleasant and cool, with average temp...",Ahmedabad
+omdave8955@gmail.com,2026-04-17 18:24:54,ladhak,"Ladakh, a stunning union territory in India, is a must-visit destination for any travel enthusiast. Located in the eastern part of the Kashmir region, Ladakh is known for its breathtaking landscapes, rich culture, and adventurous activities.
+
+The best time to visit Ladakh is from June to September, ...",Ladhak
+omdave8955@gmail.com,2026-04-17 18:25:22,science city,"You're interested in Science City. 🌆 According to my analysis, Science City in Gujarat has a crowd level of 🟢 Low, with an estimated 233 visitors per day. The Risk Flag is ✅ Normal, indicating a safe environment for visitors.
+
+If you're planning to visit, the best time is from October to March. Howe...",Science City
+omdave8955@gmail.com,2026-04-17 18:25:48,ld collage of engineering,"You're referring to LD College of Engineering, a renowned institution in Ahmedabad, Gujarat, India. If you're planning to visit the campus or the city, I'd be happy to provide you with some helpful information.
+
+The best time to visit Ahmedabad is from October to February, when the weather is pleasa...",Ld Collage Engineering
+omdave8955@gmail.com,2026-04-17 18:26:07,gtu ahmedanad,"It seems like you're referring to Gujarat Technological University (GTU) in Ahmedabad. As a travel assistant, I'd be happy to provide you with an overview of Ahmedabad, a vibrant city in the state of Gujarat, India.
+
+Ahmedabad is a great place to visit, with a rich history, cultural heritage, and mo...",Gtu Ahmedanad
+omdave8955@gmail.com,2026-04-17 18:31:27,Vidhana Soudha,"Vidhana Soudha, the legislative house of Karnataka, is a prominent government building in Bangalore, India. According to our estimates, it attracts an **Extreme** 🟢 crowd, with approximately 512 visitors per day. The Risk Flag is normal, indicating a safe environment for visitors.
+
+Located in the he...",Vidhana Soudha
+omdave8955@gmail.com,2026-04-17 18:31:45,ram mandir,"The Ram Mandir in Ayodhya, India, is a highly revered temple dedicated to Lord Ram. 
+
+According to our analysis, the crowd level at the Ram Mandir is likely to be 🟡 Medium, with an estimated 336 visitors per day. The best time to visit the temple is from October to March, when the weather is pleasan...",Barsana Mandir
+omdave8955@gmail.com,2026-04-17 18:32:17,what engeering ,"It seems like you're interested in learning about engineering. As Wikipedia explains, engineering is the practice of using natural science, mathematics, and the engineering design process to solve problems within technology, increase efficiency and productivity, and improve systems.
+
+If you're looki...",Engeering
+daveom8955@gmail.com,2026-04-17 23:49:50,taj mahal,"The Taj Mahal is a renowned mausoleum in Uttar Pradesh, India. As a popular tourist destination, it's essential to be aware of the crowd level, which is currently 🟤 Extreme. With an estimated 421 visitors per day, it's crucial to plan your visit accordingly.
+
+The best time to visit the Taj Mahal is ...",Taj Mahal
+daveom8955@gmail.com,2026-04-18 01:41:22,shimla,"Shimla, the charming hill station in the Indian state of Himachal Pradesh. Known as the ""Queen of Hill Stations,"" Shimla is a popular destination for travelers seeking a tranquil retreat from the hustle and bustle of city life.
+
+The best time to visit Shimla is from March to June, when the weather i...",Shimla
+daveom8955@gmail.com,2026-04-18 01:42:02,trimandir,"The Trimandir. Located in Adalaj, Gujarat, India, this magnificent temple is a must-visit for anyone interested in spirituality and architecture. As Wikipedia mentions, the temple is associated with Dada Bhagwan, also known as Dadashri, a spiritual leader who founded the Akram Vignan Movement.
+
+The ...",Trimandir
+daveom8955@gmail.com,2026-04-18 01:42:26,science city,"You're interested in Science City. 🌆 Located in Gujarat, India, it's a popular destination for science enthusiasts. 
+
+The crowd level at Science City is currently 🟢 Low, with an estimated 233 visitors per day. The risk flag is normal, indicating a safe environment for visitors.
+
+If you're planning t...",Science City
+daveom8955@gmail.com,2026-04-18 01:46:26,Shree Ramjanmbhumi Temple Ayodhya,"The Shree Ramjanmbhumi Temple in Ayodhya is a significant Hindu temple. Although our current dataset focuses on Akshardham Temple in Delhi, I can provide general information about the Shree Ramjanmbhumi Temple.
+
+The temple is believed to be the birthplace of Lord Rama, a major deity in Hinduism. As ...",Akshardham Temple
+daveom8955@gmail.com,2026-04-18 01:46:55,taj mahal,"The Taj Mahal is a renowned mausoleum in Uttar Pradesh, India. **Crowd Level: 🔴 Extreme** with an estimated 421 visitors per day. The Risk Flag is normal, indicating a safe environment for tourists.
+
+For a pleasant visit, consider traveling between October to March, which is the **best time** to vis...",Taj Mahal
+daveom8955@gmail.com,2026-04-18 01:47:05,Shree Ramjanmbhumi Temple Ayodhya,"The Shree Ramjanmbhumi Temple in Ayodhya is a significant Hindu temple and a major pilgrimage site. As a travel assistant, I can provide you with general information about the temple. 
+
+The temple is dedicated to Lord Rama, who is believed to have been born in Ayodhya. The temple's history and const...",Akshardham Temple
+daveom8955@gmail.com,2026-04-18 01:47:42,science city,"You're interested in Science City. 🌆 Located in Gujarat, India, it's a popular science museum. 
+
+The crowd level at Science City is 🟢 Low, with an estimated 233 visitors per day. The Risk Flag is normal, so you can plan your visit without concerns. 
+
+If you're planning to visit, the best time is fro...",Science City
+daveom8955@gmail.com,2026-04-18 01:48:36,Shree Ramjanmbhumi Temple Ayodhya,"The Shree Ramjanmbhumi Temple in Ayodhya is a significant Hindu temple. Although the provided ML model outputs are for the Akshardham Temple, I can still offer general information about the Shree Ramjanmbhumi Temple.
+
+The temple is dedicated to Lord Rama and is believed to be his birthplace. The sit...",Akshardham Temple
+daveom8955@gmail.com,2026-04-18 01:48:47,ladhak,"Ladakh, a breathtakingly beautiful union territory in India. Located in the eastern part of the Kashmir region, Ladakh is a must-visit destination for any travel enthusiast. According to Wikipedia, Ladakh is bordered by the Tibet Autonomous Region of China to the east and the Indian state of Himacha...",Ladhak
+daveom8955@gmail.com,2026-04-18 01:52:25,scienece city,"You're interested in Science City. As a popular destination, I've analyzed the data for you. 
+
+The crowd level at Science City is 🟡 Medium. However, please note that an ⚠️ Anomaly has been detected, which may indicate unusual visitor patterns or events. It's essential to check the current situation ...",City Palace
+daveom8955@gmail.com,2026-04-18 01:52:56,agra fort,"Agra Fort is a popular tourist destination in Uttar Pradesh, India. According to our analysis, the crowd level at Agra Fort is currently 🔴 High, with an estimated 468 visitors per day. The risk flag is normal, indicating a safe environment for tourists.
+
+If you're planning to visit, the best time is...",Agra Fort
+daveom8955@gmail.com,2026-04-18 01:53:05,taj mahal,"The Taj Mahal is a renowned mausoleum in Uttar Pradesh, India. According to my analysis, the **crowd level is Extreme 🔴**, with an estimated 421 visitors per day. The **Risk Flag is Normal**, indicating a safe visit.
+
+For a comfortable trip, consider visiting between **October to March**, when the w...",Taj Mahal
+daveom8955@gmail.com,2026-04-18 01:54:18,effil tower,"The iconic Eiffel Tower. Located in the heart of Paris, France, this magnificent lattice tower is a must-visit destination for any traveler. As Wikipedia notes, it was constructed from 1887 to 1889 and was named after the engineer Gustave Eiffel, whose company designed and built the tower.
+
+The best...",Effil Tower
+daveom8955@gmail.com,2026-04-18 01:54:38,paris,"Paris, the City of Light. As a global travel assistant, I'm delighted to share with you the wonders of this iconic destination. The best time to visit Paris is from September to November and from March to May, when the weather is mild and pleasant, with average temperatures ranging from 12°C to 23°C...",Paris
+daveom8955@gmail.com,2026-04-18 01:56:35,agar fort,"You're interested in Agra Fort. 📍 Located in Uttar Pradesh, India, this historic fort is a popular tourist destination. 
+
+According to our estimates, Agra Fort experiences a **🔴 High** crowd level, with approximately 468 visitors per day. The risk flag is currently **Normal**, indicating a safe envi...",Agra Fort
+daveom8955@gmail.com,2026-04-18 01:58:48,agra fort,"Agra Fort is a popular destination in Uttar Pradesh, India. According to my analysis, the crowd level at Agra Fort is currently 🔴 High, with an estimated 468 visitors per day. The risk flag is normal, indicating a safe environment for tourists.
+
+If you're planning to visit, the best time is from Oct...",Agra Fort
+daveom8955@gmail.com,2026-04-18 02:01:39,science city,"You're interested in Science City. 🌆 Located in Gujarat, India, it's a popular destination for science enthusiasts. 
+
+The crowd level at Science City is 🟢 Low, with an estimated 233 visitors per day. The Risk Flag is normal, so you can plan your visit without any concerns. 
+
+If you're planning to vi...",Science City
+daveom8955@gmail.com,2026-04-18 02:02:45,agra fort,"Agra Fort is a popular destination in Uttar Pradesh, India. According to our estimates, the crowd level at Agra Fort is 🔴 High, with approximately 468 visitors per day. The risk flag is normal, so it's a safe place to visit.
+
+If you're planning to visit, the best time is from October to March, and t...",Agra Fort
+daveom8955@gmail.com,2026-04-18 02:04:03,ram mandir,"The Ram Mandir in Ayodhya, Uttar Pradesh, is a significant Hindu temple. According to our data, the crowd level at Ram Mandir is 🟡 Medium, with an estimated 336 visitors per day. The Risk Flag is ✅ Normal, indicating a safe environment for visitors.
+
+For travelers, the best time to visit Ram Mandir ...",Barsana Mandir
+daveom8955@gmail.com,2026-04-18 02:04:34,taj mahal,"The Taj Mahal is a renowned mausoleum in Uttar Pradesh, India. **Crowd Level: 🔴 Extreme** with an estimated 421 visitors per day. The Risk Flag is normal, so it's a safe time to visit.
+
+For a comfortable trip, consider visiting between October to March, which is the best time to explore the Taj Maha...",Taj Mahal
+daveom8955@gmail.com,2026-04-18 02:04:46,ram mandir,"The Ram Mandir, a significant Hindu temple in Ayodhya, Uttar Pradesh. 🟡 Medium crowd levels are expected, with an estimated 336 visitors per day. The Risk Flag is normal, indicating a safe environment for visitors.
+
+For travel planning, the best time to visit is from October to March, with a moderat...",Barsana Mandir
+daveom8955@gmail.com,2026-04-18 02:04:57,ram mandir,"The Ram Mandir in Ayodhya, Uttar Pradesh, is a significant Hindu temple. According to our data, the crowd level at the Ram Mandir is 🟡 Medium, with an estimated 336 visitors per day. The risk flag is normal, indicating a safe environment for visitors.
+
+For travelers, the best time to visit the Ram M...",Barsana Mandir
+daveom8955@gmail.com,2026-04-18 02:05:13,nigra falls,"It seems you're referring to Abbey Falls, also known as Abbi Falls or Abbe Falls, in Karnataka, India. 
+
+The current crowd level at Abbey Falls is 🟡 Medium, with an estimated 321 visitors per day. The risk flag is normal, indicating a safe environment for tourists.
+
+Located in the Western Ghats, Abb...",Abbey Falls
+daveom8955@gmail.com,2026-04-18 02:05:26,taj mahal,"The Taj Mahal is a stunning mausoleum located in Uttar Pradesh, India. As a popular tourist destination, it's essential to be aware of the crowd level, which is currently 🟤 Extreme, with an estimated 421 visitors per day. 
+
+If you're planning to visit, consider the best time to go, which is from Oct...",Taj Mahal
+daveom8955@gmail.com,2026-04-18 02:05:47,science city\,"You're interested in Science City. 🌆 Located in Gujarat, India, it's a popular destination for science enthusiasts. 
+
+The crowd level at Science City is currently 🟢 Low, with an estimated 233 visitors per day. The risk flag is normal, so you can plan your visit without any concerns.
+
+If you're plann...",Science City
+daveom8955@gmail.com,2026-04-18 02:05:57,taj mahal,"The Taj Mahal is a renowned mausoleum in Uttar Pradesh, India. As a popular tourist destination, it's essential to plan your visit accordingly. The crowd level at the Taj Mahal is currently 🔴 Extreme, with an estimated 421 visitors per day. 
+
+If you're looking for a more serene experience, consider ...",Taj Mahal
+omdave8955@gmail.com,2026-04-18 02:35:44,agra fort,"Agra Fort is a popular destination in Uttar Pradesh, India. According to our analysis, the crowd level at Agra Fort is currently 🔴 High, with an estimated 468 visitors per day. The risk flag is ✅ Normal, indicating a safe environment for tourists.
+
+If you're planning to visit, the best time is from ...",Agra Fort
+omdave8955@gmail.com,2026-04-18 02:36:18,scienece city,"You're interested in Science City. As a global travel assistant, I can provide you with information on Science Cities around the world. 
+
+The most notable Science City is likely to be the one in Kolkata, India, or the Science City in Ahmedabad, Gujarat, India. However, without more specific informat...",City Palace
+omdave8955@gmail.com,2026-04-18 02:36:48,science city ahmedabad,"Science City in Ahmedabad is a popular destination for science enthusiasts. According to our data, the crowd level at Science City is currently 🟢 Low, with an estimated 233 visitors per day. The Risk Flag is ✅ Normal, indicating a safe environment for visitors.
+
+Located in Gujarat, Science City is a...",Science City
+daveom8955@gmail.com,2026-04-18 10:18:27,krishna janmobhoomi,"Krishna Janmabhoomi is a significant Hindu temple in Mathura, Uttar Pradesh, India. According to our estimates, the crowd level at this location is 🟡 Medium, with approximately 247 visitors per day. The risk flag is normal, indicating a safe environment for visitors.
+
+As mentioned in Wikipedia, the ...",Krishna Janmabhoomi
+daveom8955@gmail.com,2026-04-18 10:18:50,taj mahal,"The Taj Mahal, a stunning mausoleum in Uttar Pradesh, India. As a popular tourist destination, it's essential to plan your visit accordingly. The crowd level at the Taj Mahal is currently 🟤 Extreme, with an estimated 421 visitors per day. 
+
+The best time to visit the Taj Mahal is from October to Mar...",Taj Mahal
+daveom8955@gmail.com,2026-04-18 11:49:47,kya taj mahal jana chye ke nai ,"Taj Mahal jana chahiye ya nahi, yeh aapki personal preference par depend karta hai. Lekin main aapko kuch jaankari de sakta hoon jo aapke decision mein madad kar sakti hai.
+
+Taj Mahal ek bahut hi mashhoor aur sundar mausoleum hai, jo Uttar Pradesh mein sthit hai. Yeh October se March tak ka samay ya...",Taj Mahal
+daveom8955@gmail.com,2026-04-18 11:54:14,paris kovo place che,"It seems like you're referring to the famous ""Che"" or ""Chez"" places in Paris, possibly ""Chez L'Ami Jean"" or other similar establishments. However, I believe you might be looking for information on a specific spot, perhaps ""Chez KoVo"" or a similar name. 
+
+If that's the case, I'd be happy to help you ...",Paris Kovo Place Che
+daveom8955@gmail.com,2026-04-18 11:54:46,Shree Ramjanmbhumi Temple Ayodhya,"The Shree Ramjanmbhumi Temple in Ayodhya is a significant Hindu temple and a major pilgrimage site. As a travel assistant, I can provide you with general information about the temple. 
+
+The temple is dedicated to Lord Rama and is believed to be the birthplace of the deity. The temple complex is a te...",Akshardham Temple
+daveom8955@gmail.com,2026-04-18 12:16:38,ahmedab to ayodhya best trananportation,"To travel from Ahmedabad to Ayodhya, I recommend the following transportation options:
+
+1. **Train**: The most convenient way to reach Ayodhya from Ahmedabad is by train. You can take a train from Ahmedabad Junction (ADI) to Ayodhya Junction (AY) or Faizabad Junction (FD), which is about 7 km from A...",Ayodhya Hills
+daveom8955@gmail.com,2026-04-18 21:37:59,BEST TRANSPORT METHOD FOR THE PLACE AHMEDABAD TO USA,"For traveling from Ahmedabad to the USA, the best transport method is by air. 
+
+The most convenient option is to fly from Sardar Vallabhbhai Patel International Airport (AMD) in Ahmedabad to a major airport in the USA, such as John F. Kennedy International Airport (JFK) in New York or Los Angeles In...",The Ridge
+daveom8955@gmail.com,2026-04-18 21:40:08,ahmedabad to ayodhya,"To travel from Ahmedabad to Ayodhya, you have a few options. 
+
+The crowd level at Ayodhya is 🟢 Low, with an estimated 136 visitors per day. The risk flag is normal, so it's a safe destination to visit.
+
+Ayodhya is a significant pilgrimage site, but I found information on Ayodhya Hills in West Bengal...",Ayodhya Hills
+daveom8955@gmail.com,2026-04-18 21:40:56,best route for ahmedabad to ayodhya,"The best route from Ahmedabad to Ayodhya depends on your preferred mode of transportation. However, I can provide you with a general overview. 
+
+The most common route is via the Ahmedabad - Lucknow Expressway and then connecting to Ayodhya. The distance is approximately 970 km and takes around 15-16...",Ayodhya Hills
+daveom8955@gmail.com,2026-04-18 21:41:42,ahmedabad to usa best transportation,"Planning a trip from Ahmedabad to the USA. There are several transportation options to consider, and I'd be happy to guide you through the best ones.
+
+The most convenient way to reach the USA from Ahmedabad is by flying. You can take a direct or connecting flight from Sardar Vallabhbhai Patel Intern...",Ahmedabad Usa Best
+daveom8955@gmail.com,2026-04-18 21:42:32,ahmedabad to paris best travel medtod,"Traveling from Ahmedabad to Paris can be an exciting adventure. The best travel method would be by air, as it's the fastest and most convenient option. You can fly from Sardar Vallabhbhai Patel International Airport (AMD) in Ahmedabad to Paris Charles de Gaulle Airport (CDG) or Paris Orly Airport (O...",Ahmedabad Paris Best
+daveom8955@gmail.com,2026-04-18 21:44:06,ahmedabad to rajkot best transport method is and what is best route,"Traveling from Ahmedabad to Rajkot is a breeze, with several transport options available. The best transport method depends on your budget and time constraints. 
+
+For a comfortable and convenient journey, I recommend taking a train. The train journey from Ahmedabad to Rajkot takes around 4-5 hours, ...",Ahmedabad Rajkot Best
+daveom8955@gmail.com,2026-04-18 21:48:34,ahmedabad to rajkot best transport method is and what is best route,"Traveling from Ahmedabad to Rajkot is a great idea. The best transport method for this journey is by train or bus, as it's a relatively short distance of around 215 kilometers. According to Wikipedia, Rajkot is the fourth-largest city in Gujarat, located in the center of the Saurashtra region.
+
+The ...",Ahmedabad Rajkot Best
+daveom8955@gmail.com,2026-04-18 21:50:17,rajkot,"Rajkot, a vibrant city in the Indian state of Gujarat. Known for its rich history, cultural heritage, and warm hospitality, Rajkot is a must-visit destination for any traveler. The best time to visit Rajkot is from October to February, when the weather is pleasant and cool, with temperatures ranging...",Rajkot
+daveom8955@gmail.com,2026-04-18 21:52:01,places to visit in rajkot,"Rajkot, a city in the Indian state of Gujarat, is a treasure trove of rich history, culture, and natural beauty. The best time to visit Rajkot is from October to February, when the weather is pleasant and cool, with average temperatures ranging from 12°C to 25°C.
+
+Some must-visit places in Rajkot in...",Places Visit
+daveom8955@gmail.com,2026-04-18 21:52:27,5 places to vcisit in rajkot,"Rajkot, a vibrant city in the state of Gujarat, India. If you're planning to visit Rajkot, here are 5 must-visit places to add to your itinerary:
+
+1. **Mahatma Gandhi Museum**: A museum showcasing the life and legacy of Mahatma Gandhi, who spent his childhood in Rajkot.
+2. **Watson Museum**: One of ...",5 Places Vcisit
+daveom8955@gmail.com,2026-04-18 21:53:09,10 places to visit in rajkot,"Rajkot, a city in the Indian state of Gujarat, is a treasure trove of history, culture, and natural beauty. Here are 10 must-visit places to add to your itinerary:
+
+1. **Mahatma Gandhi Museum**: A tribute to the Father of the Nation, showcasing his life and legacy.
+2. **Watson Museum**: A museum sho...",10 Places Visit
+daveom8955@gmail.com,2026-04-18 21:53:20,Race Course Grounds: A popular spot for sports and recreational activities.,"The Race Course Grounds - a fantastic destination for sports enthusiasts and those looking for some outdoor fun. Located in the heart of the city, this spot is perfect for a day out with friends and family. 
+
+The best time to visit the Race Course Grounds is during the winter months, from October to...",Race Course Grounds:
+daveom8955@gmail.com,2026-04-18 21:53:46,race course rajkot,"Rajkot's Race Course, a popular spot in the city. Located in the heart of Rajkot, the Race Course is a large, open ground that hosts various events and activities throughout the year. As Wikipedia mentions, Rajkot is a city in the Saurashtra region of Gujarat, and the Race Course is one of its notab...",Race Course Rajkot
+daveom8955@gmail.com,2026-04-18 22:00:44,race course rajkot,"Rajkot, a vibrant city in Gujarat, India. The Race Course in Rajkot is a popular spot, especially for outdoor enthusiasts and fitness buffs. If you're planning to visit Rajkot, I'd be happy to give you an overview of what to expect.
+
+The best time to visit Rajkot is from October to February, when th...",Race Course Rajkot
+daveom8955@gmail.com,2026-04-18 22:01:32,serenity space gota ahmedabad to science city ahmedadabd route,"It seems like you're planning a trip to Ahmedabad, a vibrant city in Gujarat, India. To get to Science City from Serenity Space in Gota, I'd be happy to help you with the route.
+
+The most convenient way to reach Science City would be by taking a taxi or ride-hailing service, which should take around...",Serenity Space Gota Ahmedabad
+daveom8955@gmail.com,2026-04-18 22:02:13,rajkot to ahmedabad science city route,"Rajkot to Ahmedabad is a fantastic journey, and I'd be happy to help you with the route to Science City. 
+
+The best way to reach Ahmedabad from Rajkot is by road or train. The distance between the two cities is approximately 215 kilometers, and the journey takes around 3-4 hours by car, depending on...",Rajkot Ahmedabad Science
+daveom8955@gmail.com,2026-04-18 22:03:21,science city,"You're interested in Science City. According to my analysis, the crowd level at Science City is 🟢 Low, with an estimated 233 visitors per day. The Risk Flag is normal, indicating a safe environment for visitors.
+
+Science City is located in Gujarat, India, and is a great place to visit from October t...",Science City
+daveom8955@gmail.com,2026-04-18 22:11:37,rouet to ambaji,"You're planning a trip to Ambaji, a beautiful pilgrimage town in Gujarat, India. To get to Ambaji, you can take various routes depending on your starting location. 
+
+If you're traveling from major cities like Ahmedabad or Mumbai, you can take a bus or train to Abu Road, which is the nearest railway ...",Rouet Ambaji
+daveom8955@gmail.com,2026-04-18 22:12:19,serenity space to science city ahmedabad,"To get to Science City in Ahmedabad from Serenity Space, I'd be happy to help you with the route. However, I need more information about Serenity Space, such as its location. 
+
+Assuming you're referring to a location in Ahmedabad, Science City is approximately 10-15 km from the city center. You can ...",Science City
+daveom8955@gmail.com,2026-04-18 22:12:59,nava vadaj ahmedabad to kankari lake ahmedabad,"To get to Kankaria Lake from Nava Vadaj in Ahmedabad, I can provide you with route information. 
+
+The distance between Nava Vadaj and Kankaria Lake is approximately 10-12 km. You can take a bus or an auto-rickshaw from Nava Vadaj to reach Kankaria Lake. Alternatively, you can also hire a taxi or dri...",Chamera Lake
+daveom8955@gmail.com,2026-04-18 22:14:48,rajkot,"Rajkot, a vibrant city in the Indian state of Gujarat. Known for its rich history, cultural heritage, and industrial significance, Rajkot is a must-visit destination for travelers. The best time to visit Rajkot is from October to February, when the weather is pleasant and cool, with temperatures ran...",Rajkot
+daveom8955@gmail.com,2026-04-18 22:15:25,ahmedabad to amritsar best route and best mode of transport,"Planning a trip from Ahmedabad to Amritsar. The best route would be via the Ahmedabad - Delhi - Amritsar route, covering a distance of approximately 1,100 km. 
+
+For the best mode of transport, I'd recommend taking a flight from Ahmedabad's Sardar Vallabhbhai Patel International Airport (AMD) to Sri ...",Ahmedabad Amritsar Best
+daveom8955@gmail.com,2026-04-18 22:19:07,"ahmedabad to ujjain mahakaleswer temple best roue and location and 
+give 7 points description for mahakaleshwaer temple ujjain","To reach Mahakaleshwar Temple in Ujjain from Ahmedabad, the best route is via NH47 and NH52, covering approximately 570 km and taking around 9-10 hours by car.
+
+Here are 7 key points describing Mahakaleshwar Temple:
+1. **Location**: The temple is situated on the banks of the Shipra River in Ujjain, ...",Akshardham Temple
+daveom8955@gmail.com,2026-04-18 22:20:23,"Mahakaleshwar Temple  Ujjain, Madhya Pradesh.","The Mahakaleshwar Temple in Ujjain, Madhya Pradesh, is a revered Hindu temple dedicated to Lord Shiva. As one of the twelve Jyotirlingas in India, it attracts a significant number of devotees. 
+
+The crowd level at Mahakaleshwar Temple is typically 🟡 Medium, with a large influx of visitors during fes...",Akshardham Temple
+daveom8955@gmail.com,2026-04-18 22:20:42,rajkot,"Rajkot, a vibrant city in the Indian state of Gujarat. Known for its rich history, cultural significance, and warm hospitality. If you're planning to visit Rajkot, the best time to do so is from October to February, when the weather is pleasant and cool, with temperatures ranging from 10 to 25 degre...",Rajkot
+daveom8955@gmail.com,2026-04-18 22:21:27,ahmedabad to ujjan,"You're planning a trip from Ahmedabad to Ujjain. Ujjain is a historic city in Madhya Pradesh, India, known for its rich cultural heritage and spiritual significance. 
+
+The best time to visit Ujjain is from October to March, when the weather is pleasant and cool. During this period, you can comfortab...",Ahmedabad Ujjan
+daveom8955@gmail.com,2026-04-18 22:22:00, ahmedabad to ujjan route,"Planning a trip from Ahmedabad to Ujjain. Ujjain is a historic city in Madhya Pradesh, known for its rich cultural heritage and spiritual significance. 
+
+The best time to visit Ujjain is during the winter months (October to February) when the weather is pleasant and ideal for sightseeing. Summer can...",Ahmedabad Ujjan Route
+daveom8955@gmail.com,2026-04-18 22:23:08,"
+ahmedabad to ujjan route uder 12 hrs","Planning a trip from Ahmedabad to Ujjain. The distance between these two cities is approximately 410 kilometers, and the journey can be completed under 12 hours, depending on the mode of transport and traffic conditions.
+
+The best time to visit Ujjain is during the winter months (October to February...",Ahmedabad Ujjan Route
+daveom8955@gmail.com,2026-04-18 22:23:31,ahmedabad to ujjan route under 12 hrs,"Planning a trip from Ahmedabad to Ujjain. The distance between these two cities is approximately 570 kilometers, and the travel time can vary depending on the mode of transport and route you take.
+
+To cover this distance in under 12 hours, I'd recommend taking a train or a bus. The fastest train fro...",Ahmedabad Ujjan Route
+daveom8955@gmail.com,2026-04-18 22:23:40,ahmedabad to ujjan route u,"Planning a trip from Ahmedabad to Ujjain. Ujjain is a historic city in Madhya Pradesh, India, known for its rich cultural heritage and spiritual significance. 
+
+To get to Ujjain from Ahmedabad, you can take a train or bus. The most convenient option is to take a train from Ahmedabad Railway Station ...",Ahmedabad Ujjan Route
+daveom8955@gmail.com,2026-04-18 22:23:49,ahmedabad to ujjan route \,"Planning a trip from Ahmedabad to Ujjain. Ujjain is a historic city in Madhya Pradesh, known for its rich cultural heritage and spiritual significance. 
+
+To get to Ujjain from Ahmedabad, you can take a train or bus. The most convenient option is to take a train from Ahmedabad Railway Station to Ujja...",Ahmedabad Ujjan Route
+daveom8955@gmail.com,2026-04-18 22:24:10,short rouet for ahmedabad to ujjan route ,"The shortest route from Ahmedabad to Ujjain. I'd be happy to help you with that.
+
+The most convenient way to reach Ujjain from Ahmedabad is by road or train. The driving distance between Ahmedabad and Ujjain is approximately 370 kilometers, and the journey takes around 6-7 hours by car, depending on...",Short Rouet Ahmedabad
+daveom8955@gmail.com,2026-04-18 22:25:17,gota ahmedabad to rajkot,"Planning a trip from Gota, Ahmedabad to Rajkot. The distance between Gota, Ahmedabad, and Rajkot is approximately 215 kilometers, and the journey can take around 4-5 hours by road, depending on traffic conditions.
+
+The best time to visit Rajkot is during the winter months, from October to February, ...",Gota Ahmedabad Rajkot
+daveom8955@gmail.com,2026-04-18 22:25:45,gota ahmedabad to rajkot best route and best transport method,"Traveling from Gota, Ahmedabad to Rajkot can be a breeze with the right route and transportation. The best route would be via the Ahmedabad-Rajkot National Highway 47, which covers a distance of approximately 215 kilometers. 
+
+For the best transport method, I would recommend taking a bus or a taxi, ...",Gota Ahmedabad Rajkot
+daveom8955@gmail.com,2026-04-18 22:26:17,short rouet for ahmedabad to ujjan route,"The route from Ahmedabad to Ujjain is quite straightforward. To get to Ujjain, you can take the NH47 and NH52 highways, which cover a distance of approximately 390 kilometers. The journey typically takes around 6-7 hours by car, depending on traffic and road conditions.
+
+If you're looking for a more...",Short Rouet Ahmedabad
+daveom8955@gmail.com,2026-04-18 22:30:43,ahmedab to rajkot best route,"Planning a trip from Ahmedabad to Rajkot. The best route would be via the NH47 and NH27 highways, which covers a distance of approximately 215 kilometers and takes around 4-5 hours by car, depending on traffic conditions.
+
+If you prefer public transport, you can take a bus or train. The train journe...",Ahmedab Rajkot Best
+daveom8955@gmail.com,2026-04-18 22:31:16,find the ahmedabad to rajkot rouet,"The primary intent is to find the route from Ahmedabad to Rajkot. 
+
+The most relevant route is via the Ahmedabad-Rajkot Highway (NH47 and NH27). The approximate distance is 215 km, and the journey typically takes around 4 hours by car, depending on traffic conditions. 
+
+Here's a step-by-step guide:
+...",The Ridge
+daveom8955@gmail.com,2026-04-18 22:31:55,ahmedabad to rajkot best route and best mode to transport,"Planning a trip from Ahmedabad to Rajkot. The best route would be via the Ahmedabad-Rajkot National Highway 47, which covers a distance of approximately 215 kilometers and takes around 4-5 hours by car, depending on traffic conditions.
+
+As for the best mode of transport, you have several options. Yo...",Ahmedabad Rajkot Best
+daveom8955@gmail.com,2026-04-18 22:32:25,ahmedabad to rajkot best route and best mode to transport,"Planning a trip from Ahmedabad to Rajkot. The best route would be via the Ahmedabad-Rajkot National Highway 47, which covers a distance of approximately 215 kilometers and takes around 4-5 hours by road, depending on traffic conditions.
+
+As for the best mode of transport, you have several options. I...",Ahmedabad Rajkot Best
+daveom8955@gmail.com,2026-04-18 22:34:09,ahmedabad to rajkot best route and best mode to transport,"Planning a trip from Ahmedabad to Rajkot. The best route would be via the Ahmedabad-Rajkot National Highway (NH47), which covers a distance of approximately 215 kilometers and takes around 4-5 hours by car, depending on traffic.
+
+As for the best mode of transport, you have several options. If you pr...",Ahmedabad Rajkot Best
+daveom8955@gmail.com,2026-04-18 22:35:21,Ahmedabad to Rajkot  route and best mode to transport,"Planning a trip from Ahmedabad to Rajkot. The best route from Ahmedabad to Rajkot is via the Ahmedabad-Rajkot National Highway (NH 47) or the Ahmedabad-Rajkot Highway (SH 20), which covers a distance of approximately 215 kilometers. 
+
+As for the best mode of transportation, you have several options....",Ahmedabad Rajkot Route
+daveom8955@gmail.com,2026-04-18 22:36:25,Ahmedabad to Rajkot route and best mode to transport,"Planning a trip from Ahmedabad to Rajkot. The distance between these two cities is approximately 215 kilometers, and there are several transport options available.
+
+The best mode of transport from Ahmedabad to Rajkot depends on your budget, time, and personal preferences. Here are a few options:
+
+1....",Rajkot
+daveom8955@gmail.com,2026-04-18 22:37:40,ahmedabad to ujjain,"Planning a trip from Ahmedabad to Ujjain. Ujjain is a historic city in Madhya Pradesh, known for its rich cultural heritage and spiritual significance. 
+
+The best time to visit Ujjain is from October to March, when the weather is pleasant and cool. You can take a flight or train from Ahmedabad to Uj...",Ahmedabad Ujjain
+daveom8955@gmail.com,2026-04-18 22:41:58,ambaji to serenity space gota ahmedabad route and best transportration,"Ambaji to Serenity Space in Gota, Ahmedabad, is a fascinating journey. To get there, I recommend the following route: from Ambaji, take the NH47 highway towards Ahmedabad, and then connect to the Ahmedabad-Vadodara Expressway. Once you reach Ahmedabad, take the SG Road (Sarkhej-Gandhinagar Highway) ...",Serenity
+daveom8955@gmail.com,2026-04-18 22:42:42,ambaji to ahmedabad best route and best tarnspotation,"Planning a trip from Ambaji to Ahmedabad. The best route would be via the NH47 and NH48 highways, which covers a distance of approximately 180 km and takes around 3-4 hours by car, depending on traffic.
+
+For transportation, you have several options:
+
+1. **Bus**: Gujarat State Road Transport Corporat...",Ahmedabad
+daveom8955@gmail.com,2026-04-18 22:46:22,ambaji to ahmedabad best route and best tarnspotation,"Planning a trip from Ambaji to Ahmedabad. The best route would be via the NH47 and NH48 highways, which covers a distance of approximately 185 kilometers and takes around 3-4 hours by car, depending on traffic conditions.
+
+For transportation, you have several options:
+
+1. **Bus**: Gujarat State Road...",Ahmedabad
+daveom8955@gmail.com,2026-04-18 22:46:45,ahmedabad to usa,"Planning a trip from Ahmedabad to the USA can be an exciting adventure. The USA is a vast and diverse country, offering a wide range of experiences, from vibrant cities to stunning natural landscapes.
+
+The best time to visit the USA depends on your destination. Generally, spring (April-May) and autu...",Ahmedabad Usa
+daveom8955@gmail.com,2026-04-18 22:47:58,ahmedabad to united states of ameriac route and distance,"Planning a trip from Ahmedabad to the United States of America. The distance between Ahmedabad, India, and the United States is approximately 8,300 to 9,500 miles (13,358 to 15,287 kilometers), depending on the specific destination in the US.
+
+The most common route from Ahmedabad to the US involves ...",United
+daveom8955@gmail.com,2026-04-18 22:48:47,"serenity space ,gota ,ahmedabad to science city ","To get to Science City from Serenity Space in Gota, Ahmedabad, you can follow these directions. The estimated distance is approximately 15-20 km, and the journey should take around 30-40 minutes depending on traffic.
+
+The crowd level at Science City is currently 🟢 Low, with an estimated 233 visitors...",Science City
+daveom8955@gmail.com,2026-04-18 22:49:57,"serenity space ,gota ,ahmedabad to science city also 5 short points descripont of place science city and best transporttaion method","To get to Science City from Serenity Space, Gota, Ahmedabad, the best route is approximately 20-25 km and takes around 30-40 minutes by car depending on traffic. 
+
+The current crowd level at Science City is 🟢 Low, with an estimated 233 visitors per day. 
+
+Here are 5 short points describing Science C...",Science City
+daveom8955@gmail.com,2026-04-18 22:57:20,"serenity space ,gota ,ahmedabad to science city also 5 short points descripont of place science city and best transporttaion method","To get to Science City from Serenity Space, Gota, Ahmedabad, the most convenient route would be to take the Sardar Patel Ring Road and then connect to the Science City Road. The estimated distance is approximately 25 km and may take around 45 minutes to an hour depending on traffic.
+
+🟢 The crowd lev...",Science City
+daveom8955@gmail.com,2026-04-18 22:57:56,"serenity space ,gota ,ahmedabad to science city  best transporttaion method","To travel from Serenity Space in Gota, Ahmedabad to Science City, I recommend the following transportation method based on the available data:
+
+The best way to reach Science City from Serenity Space, Gota would be to take a taxi or ride-hailing service, as it provides the most convenient and relativ...",Science City
+daveom8955@gmail.com,2026-04-18 22:58:45,"serenity space ,gota ,ahmedabad to science city best transporttaion method","To travel from Serenity Space in Gota, Ahmedabad to Science City, the best transportation method would be by car or taxi, as it provides the most convenience and flexibility. 
+
+According to my analysis, the crowd level at Science City is currently 🟢 Low, with an estimated 233 visitors per day. The r...",Science City
+daveom8955@gmail.com,2026-04-18 22:58:58,"serenity space ,gota ,ahmedabad to science city also 5 short points descripont of place science city and best transporttaion method","To get to Science City from Serenity Space, Gota, Ahmedabad, the best route would be to take the Sardar Patel Ring Road and then connect to the Science City Road. The estimated distance is around 20-25 km and the journey should take approximately 30-40 minutes depending on traffic.
+
+Here are 5 short...",Science City
+daveom8955@gmail.com,2026-04-18 22:59:34,"serenity space ,gota ,ahmedabad to science city also 5 short points descripont of place science city ","To get to Science City from Serenity Space, Gota, Ahmedabad, you can follow these directions: 
+1. From Serenity Space, head east towards Sardar Patel Ring Road.
+2. Continue on Sardar Patel Ring Road for about 10 km.
+3. Take a left turn onto Science City Road.
+4. Science City will be on your right af...",Science City
+daveom8955@gmail.com,2026-04-18 23:00:50,sal institue of technology collage,"The Sal Institute of Technology and Engineering Research, commonly referred to as the Sal Institute of Technology, is a prestigious educational institution located in Ahmedabad, Gujarat, India. If you're planning to visit the campus or attend the college, here's a brief overview to help you prepare:...",Sal Institue Technology
+daveom8955@gmail.com,2026-04-18 23:01:28,Sal Institute of Technology and Engineering Research in ahmedabad,"The Sal Institute of Technology and Engineering Research in Ahmedabad, India. Located in the vibrant city of Ahmedabad, Gujarat, this institution is a hub for innovation and learning. 
+
+If you're planning to visit the Sal Institute, the best time to do so would be during the winter months (October t...",Sal Institute Technology
+daveom8955@gmail.com,2026-04-18 23:02:01,amritsar,"Amritsar, a city in the Indian state of Punjab, is a must-visit destination for any traveler. Known for its rich cultural heritage and historical significance, Amritsar is a city that will leave you enchanted. The best time to visit Amritsar is from October to March, when the weather is mild and ple...",Amritsar
+daveom8955@gmail.com,2026-04-18 23:02:37,best route to wagha boder amritsar,"The Wagha Border in Amritsar is a must-visit destination, especially if you're interested in history and culture. To get to the Wagha Border, I'd recommend the following route:
+
+From Amritsar city, take the Grand Trunk Road (GT Road) towards Lahore, Pakistan. The Wagha Border is approximately 28 kil...",Amritsar
+daveom8955@gmail.com,2026-04-18 23:03:16,best route from ahmedabad to wagha boder amritsar,"Planning a trip from Ahmedabad to the iconic Wagah Border in Amritsar. The best route would be to take a combination of trains, buses, or flights, and then a taxi or auto-rickshaw for the final leg.
+
+Here's a suggested itinerary:
+
+1. **Train or Flight**: Take a train or flight from Ahmedabad to Amri...",Wagha
+daveom8955@gmail.com,2026-04-18 23:04:59,best route from ahmedabad to wagha boder amritsar total distance,"The best route from Ahmedabad to Wagha Border, Amritsar is a fascinating journey. To start, you'll need to cover a total distance of approximately 1,070 km (664 miles). 
+
+The most convenient route would be to take the train or drive via the National Highway 48 (NH 48) and then connect to NH 3, follo...",Wagha
+daveom8955@gmail.com,2026-04-19 23:28:43,best route from ahmedabad to wagha boder amritsar total distance,"Planning a trip from Ahmedabad to the Wagah Border in Amritsar, a historic and culturally significant destination. The best route from Ahmedabad to Wagah Border, Amritsar is primarily by road and train, with the option to fly into Amritsar and then take a taxi or bus to the border.
+
+The total distan...",Wagha
+daveom8955@gmail.com,2026-04-19 23:36:26,best route from ahmedabad to wagha boder amritsar total distance,"Planning a trip from Ahmedabad to the Wagah Border in Amritsar. The best route would be to take the train or drive via the National Highway. 
+
+The total distance from Ahmedabad to Amritsar is approximately 1,074 km (667 miles), and from Amritsar to the Wagah Border, it's an additional 32 km (20 mile...",Wagha
+daveom8955@gmail.com,2026-04-19 23:37:24,serenity space gota ahmedabad to race cource rajkot,"It seems like you're planning a trip from Serenity Space in Gota, Ahmedabad to the Race Course in Rajkot. That's quite an adventure.
+
+To get to Rajkot, you can take a bus or a taxi from Ahmedabad. The journey typically takes around 4-5 hours, depending on traffic. Alternatively, you can also take a ...",Serenity Space Gota Ahmedabad
+daveom8955@gmail.com,2026-04-19 23:38:23,serenity space gota ahmedabad to race cource rajkot route,"It seems like you're looking for a route from Serenity Space in Gota, Ahmedabad to a race course in Rajkot. I'd be happy to help you with that.
+
+To get to Rajkot from Ahmedabad, you can take the Ahmedabad-Rajkot Highway, which is approximately a 4-hour drive covering around 215 kilometers. If you're...",Rewa
+daveom8955@gmail.com,2026-04-19 23:39:11,serenity space gota ahmedabad torajkot route,"It seems like you're planning a trip from Serenity Space in Gota, Ahmedabad to Torajkot. While I don't have specific information about Serenity Space, I can provide you with general guidance on traveling from Ahmedabad to Torajkot.
+
+To get to Torajkot, you'll likely need to take a combination of loc...",Serenity Space Gota Ahmedabad
+daveom8955@gmail.com,2026-04-19 23:39:31,serenity space gota ahmedabad to rajkot route,"It seems like you're planning a journey from Ahmedabad to Rajkot, and I'd be happy to help. While I couldn't find any specific information on ""Serenity Space Gota,"" I can provide you with general travel information for this route.
+
+The distance between Ahmedabad and Rajkot is approximately 215 kilom...",Rajkot
+daveom8955@gmail.com,2026-04-19 23:45:28,Ambaji to Ahmedabad,"Planning a trip from Ambaji to Ahmedabad. Ambaji is a beautiful town in Gujarat, famous for its Ambaji Temple, a significant pilgrimage site for Hindus. To get to Ahmedabad, you have a few options. 
+
+The most convenient way is by road, which takes around 5-6 hours, depending on traffic. You can hire...",Ambaji Ahmedabad
+daveom8955@gmail.com,2026-04-19 23:47:13,ambaji to ahmedabad route,"The route from Ambaji to Ahmedabad is a popular one, especially for pilgrims and travelers exploring the beautiful state of Gujarat, India. Ambaji is a significant temple town, famous for its Ambika Temple, while Ahmedabad is the largest city in Gujarat, known for its rich history, cultural heritage...",Ahmedabad
+daveom8955@gmail.com,2026-04-19 23:56:35,science city\,"You're interested in Science City. According to my analysis, the crowd level at Science City is 🟢 Low, with an estimated 233 visitors per day. The risk flag is normal, so you don't have to worry about any anomalies. 
+
+Science City is located in Gujarat, India, and it's a great place to visit if you'...",Science City
+daveom8955@gmail.com,2026-04-19 23:56:59,best route to go science city,"Science City is a popular destination in many cities around the world. To provide you with the best route, I'll need to assume you're referring to a specific Science City. Let's take Kolkata's Science City in India as an example.
+
+The best route to Science City in Kolkata depends on your starting lo...",Science City
+daveom8955@gmail.com,2026-04-19 23:57:43,best route from Rajkot to go science city,"Rajkot to Gujarat Science City - what a fantastic destination. Gujarat Science City is an amazing place to explore, with its interactive exhibits, planetarium, and amphitheater. 
+
+To get there, the best route from Rajkot would be to take the Ahmedabad-Rajkot Highway. The journey is approximately 215...",Goa
+daveom8955@gmail.com,2026-04-19 23:58:38,best route from Rajkot to science city,"Rajkot to Science City, that's a great destination. Science City is located in Ahmedabad, so I'll guide you through the best route from Rajkot to Ahmedabad.
+
+The distance between Rajkot and Ahmedabad is approximately 215 kilometers, and the journey takes around 3-4 hours depending on the mode of tra...",Science
+daveom8955@gmail.com,2026-04-19 23:59:29,best route from Rajkot to science city Ahmedabad,"Rajkot to Ahmedabad, a great journey ahead. The best route from Rajkot to Science City in Ahmedabad is primarily via the Ahmedabad-Rajkot National Highway (NH47) and then connecting to the Sardar Patel Ring Road. 
+
+To be more specific, you can take the NH47 from Rajkot towards Ahmedabad, and then ta...",Science
+daveom8955@gmail.com,2026-04-20 00:00:03,ahmedabad to ambaji,"Planning a trip from Ahmedabad to Ambaji. Ambaji is a beautiful town in Gujarat, India, famous for its stunning temples and natural scenery. 
+
+To get to Ambaji from Ahmedabad, you can take a bus or drive, which takes around 4-5 hours. The distance is approximately 180 km. You can also take a train t...",Ahmedabad Ambaji
+daveom8955@gmail.com,2026-04-20 00:00:59, ahmedabad to ambaji route,"Planning a trip from Ahmedabad to Ambaji. The distance between these two beautiful destinations is approximately 185 kilometers. The most convenient way to reach Ambaji from Ahmedabad is by road, which takes around 3-4 hours depending on traffic.
+
+The best route from Ahmedabad to Ambaji is via the N...",Ambaji
+daveom8955@gmail.com,2026-04-20 00:01:37,rajkot to ahmedabad route,"The route from Rajkot to Ahmedabad is a popular one in the state of Gujarat, India. The distance between the two cities is approximately 215 kilometers, and the journey can take around 4-5 hours by road, depending on traffic and the mode of transport.
+
+The most convenient way to travel from Rajkot t...",Ahmedabad
+daveom8955@gmail.com,2026-04-20 00:02:22,serenity space gote ahmedabad to ambaji route\,"A serene journey from Ahmedabad to Ambaji sounds like a wonderful idea. To get to Ambaji, you can take the NH47 highway from Ahmedabad, which is approximately a 180 km drive. The route takes you through the beautiful landscapes of North Gujarat, with the Araveli Hill range surrounding Ambaji.
+
+The b...",Ambaji
+daveom8955@gmail.com,2026-04-20 00:02:59,serenity space gote ahmedabad to ambaji best and shortest route,"I'm happy to help you find the best and shortest route from Ahmedabad to Ambaji. Ambaji is a beautiful town in Gujarat, surrounded by the Araveli Hill range, and it's a great destination for those seeking serenity and a connection with nature.
+
+The best and shortest route from Ahmedabad to Ambaji is...",Ambaji
+daveom8955@gmail.com,2026-04-20 00:03:47,serenity space gota ahmedabad to ambaji best and shortest route,"A journey to Ambaji, a serene town in Gujarat, India, surrounded by the Araveli Hill range. To get to Ambaji from Ahmedabad, I recommend taking the NH47 and NH68 route, which is approximately 180 km and takes around 3-4 hours by car, depending on traffic.
+
+The best time to visit Ambaji is from Octob...",Ambaji
+daveom8955@gmail.com,2026-04-20 00:04:46,serenity space gota to ambaji best and shortest route,"I'd be happy to help you find the best and shortest route from Serenity Space Gota to Ambaji. 
+
+Gota is a suburb in Ahmedabad, Gujarat, and Ambaji is a census town in Banaskantha district, also in Gujarat. The most convenient way to travel from Gota to Ambaji would be by road or by train, followed b...",Ambaji
+daveom8955@gmail.com,2026-04-20 00:10:22,gota to narangpura ahmedabad route,"You're planning a trip within Ahmedabad, Gujarat. To get to Narangpura from Gota, I recommend taking a local mode of transport. The distance between the two areas is approximately 10-12 kilometers.
+
+The best way to travel would be by taxi or auto-rickshaw, which are readily available in Ahmedabad. Y...",Gurgaon
+daveom8955@gmail.com,2026-04-20 00:10:48,areas in ahmedabd,"Ahmedabad, a vibrant city in the state of Gujarat, India. The city is divided into several areas, each with its own unique character. Let me give you an overview of some of the main areas to explore:
+
+1. **Old City**: The historic heart of Ahmedabad, with narrow streets, ancient mosques, and traditi...",Areas Ahmedabd
+daveom8955@gmail.com,2026-04-20 00:11:01,Ashram Road route,"For Ashram Road route, I found that it's located in Ahmedabad, Gujarat. The primary intent is transport, and I'll provide relevant insights.
+
+According to our ML model, Ashram Road is expected to have a 🟡 Medium crowd level. The estimated visitors per day are around 250. The road is a major route in...",Mi Road
+daveom8955@gmail.com,2026-04-20 09:51:32,ahmedabad to Rajkot best route,"Planning a trip from Ahmedabad to Rajkot. The best route would be via the Ahmedabad-Rajkot Highway, which is approximately 215 km and takes around 4 hours by car, depending on traffic. You can also take a bus or taxi, which are readily available from Ahmedabad's main bus station, Geetamandir Bus Dep...",Rajkot
+daveom8955@gmail.com,2026-04-21 01:40:12,science city ahmedabad,"The Science City in Ahmedabad is a popular destination. According to my analysis, the crowd level is 🟢 Low, with an estimated 233 visitors per day. The best time to visit is from October to March. 
+
+The Science City has a rating of 4.5 and offers a wide range of interactive science exhibits. The tic...",Science City
+daveom8955@gmail.com,2026-04-21 01:42:00,ahmedabad to ambaji route and 5 description on ambaji,"Planning a trip from Ahmedabad to Ambaji? The route is quite straightforward. You can take the NH47 highway from Ahmedabad to Ambaji, which is approximately a 180 km journey and takes around 3-4 hours by car or bus. Alternatively, you can also take a train from Ahmedabad to Abu Road, and then take a...",Mumbai
+daveom8955@gmail.com,2026-04-21 01:42:27,ahmedabad to Ambaji Temple route and 5 description on ambaji,"Welcome to India's vibrant travel scene. I'd be happy to help you with the route from Ahmedabad to Ambaji Temple and give you a brief overview of this stunning destination.
+
+The route from Ahmedabad to Ambaji Temple is approximately 180 km and takes around 3-4 hours by car or bus. You can take the N...",Mumbai
+daveom8955@gmail.com,2026-04-21 01:42:43,ahmedabad to Ambaji Temple route and 5 description on ambaji temple,"To get to Ambaji Temple from Ahmedabad, you can take a bus or drive via the NH47 and NH68 highways, covering a distance of approximately 180 km. The journey typically takes around 3-4 hours, depending on traffic. Alternatively, you can take a train to Abu Road, which is about 20 km from Ambaji, and ...",Mumbai
+daveom8955@gmail.com,2026-04-21 01:43:13,ahmedabad to Rajkot route and 5 description on Rajkot,"Rajkot, a vibrant city in the state of Gujarat, India. To get to Rajkot from Ahmedabad, you can take the NH47 and NH27 highways, which cover a distance of approximately 215 kilometers. The journey typically takes around 4-5 hours by car or bus, depending on traffic conditions. You can also take a tr...",Rajkot
+daveom8955@gmail.com,2026-04-21 01:43:39,ambaji temple rouet,"The Ambaji Temple is a significant pilgrimage site in Gujarat, India. For those planning to visit, here's some helpful information:
+
+The best time to visit the Ambaji Temple is from October to March. The temple has a rating of 4.4 and an estimated 241 visitors per day. The crowd level is expected to...",Akshardham Temple
+daveom8955@gmail.com,2026-04-21 01:44:00,ambaji ,"Ambaji, a charming town in the Banaskantha district of Gujarat, India. Nestled in the Araveli Hill range, Ambaji is a treasure trove of natural beauty, rich history, and vibrant culture. 
+
+The best time to visit Ambaji is from October to February, when the weather is pleasant and mild, with temperat...",Ambaji
+daveom8955@gmail.com,2026-04-21 01:44:31,ahmedabad to Rajkot route and 5 description on Rajkot,"Rajkot, a city in the Indian state of Gujarat, is a must-visit destination for its rich history, cultural heritage, and natural beauty. To get to Rajkot from Ahmedabad, you can take the NH47 highway, which is approximately a 4-hour drive covering a distance of around 215 kilometers. Alternatively, y...",Rajkot
+aidemandtourisumforecasting@gmail.com,2026-04-29 18:59:15,taj mahal route,"To visit the Taj Mahal, be prepared for an 🟤 Extreme crowd level. The best time to visit is from October to March, and it's recommended to go in the morning. 
+
+The Taj Mahal is located in Uttar Pradesh, and the nearest major city is Agra. If you're coming from Delhi, you can take a train or drive vi...",Taj Mahal
+aidemandtourisumforecasting@gmail.com,2026-04-29 18:59:49,ambaji temple,"The Ambaji Temple. As a significant pilgrimage site, it attracts many visitors. According to our data, if you're planning to visit a similar temple, such as the Akshardham Temple, you can expect a crowd level of 🟡 Medium, with an estimated 241 visitors per day.
+
+The Ambaji Temple, located in Gujarat...",Akshardham Temple
+aidemandtourisumforecasting@gmail.com,2026-04-29 19:00:01,ambaji,"Ambaji, a charming town in the Banaskantha district of Gujarat, India. If you're planning to visit Ambaji, you're in for a treat. The best time to visit is from October to February, when the weather is pleasant and mild, with temperatures ranging from 10 to 25 degrees Celsius.
+
+Ambaji is surrounded ...",Ambaji
+aidemandtourisumforecasting@gmail.com,2026-04-29 19:00:57,from ahmedabad to ambaji total km,"Planning a trip from Ahmedabad to Ambaji. The total distance between Ahmedabad and Ambaji is approximately 185 kilometers. The journey typically takes around 3-4 hours by car, depending on traffic and road conditions.
+
+If you're planning to visit Ambaji, the best time to go is from October to Februa...",Mumbai
+aidemandtourisumforecasting@gmail.com,2026-04-29 19:01:21,from ahmedabad to ambaji total km not mumbai,"I'd be happy to help you with the distance from Ahmedabad to Ambaji. The total distance between Ahmedabad and Ambaji is approximately 185 kilometers. The journey typically takes around 3-4 hours by car, depending on traffic and road conditions.
+
+If you're planning to visit Ambaji, the best time to g...",Mumbai
+aidemandtourisumforecasting@gmail.com,2026-04-29 19:01:46,ambaji,"Ambaji, a charming census town in Gujarat, India. Nestled in the Banaskantha district, Ambaji is a hidden gem surrounded by the stunning Araveli Hill range. If you're planning to visit, the best time is from October to February, when the weather is pleasant and cool, with temperatures ranging from 1...",Ambaji
+aidemandtourisumforecasting@gmail.com,2026-04-29 19:02:47,ambji total distance,"Ambaji. It's a charming town in the Banaskantha district of Gujarat, India, famous for its Ambaji Temple, a significant pilgrimage site for Hindus. The total distance to Ambaji depends on your starting point, but I can provide you with some general information.
+
+If you're planning to visit Ambaji, t...",Ambji Total Distance

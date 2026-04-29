@@ -1,0 +1,18 @@
+.venv/
+__pycache__/
+.env
+*.pyc
+# API keys & secrets — NEVER commit these
+.streamlit/secrets.toml
+.env
+*.env
+
+# IDE
+.idea/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+.streamlit/secrets.toml
